@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "email": "leanne@example.com",
+    "address": {
+      "street": "Kulas Light",
+      "city": "Gwenborough"
+    },
+    "company": {
+      "name": "Romaguera-Crona"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "email": "ervin@example.com",
+    "address": {
+      "street": "Victor Plains",
+      "city": "Wisokyburgh"
+    },
+    "company": {
+      "name": "Deckow-Crist"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "email": "clementine@example.com",
+    "address": {
+      "street": "Douglas Extension",
+      "city": "McKenziehaven"
+    },
+    "company": {
+      "name": "Romaguera-Jacobson"
+    }
+  }
+]
